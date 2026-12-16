@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# PyInstaller build artifacts & binaries (distributed via GitHub Releases)
+build/
+dist/
+*.exe
+*.rar
+*.zip
+Heart Attack User Application/
+
+# Large presentation export & private documentation (student IDs)
+Presentation/Heart Attack Prediction.pdf
+Documentation/Project Documentation.docx
+
+# IDE / Editor / OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment & secrets
+.env
+.env.*
