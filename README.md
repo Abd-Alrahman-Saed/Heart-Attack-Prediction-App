@@ -62,6 +62,10 @@ The **Random Forest Classifier** significantly outperformed Logistic Regression 
 
 The GUI (`App.py`) provides a simple form to enter patient measurements and receive an instant risk prediction:
 
+<p align="center">
+  <img src="assets/app-screenshot.png" alt="Heart Attack Prediction Desktop App" width="320" />
+</p>
+
 - **Inputs:** Age, Gender (`1` = Male / `0` = Female), Blood Sugar (`mg/dL`), CK-MB (`ng/mL`), Troponin (`ng/mL`), Systolic BP (`mmHg`), and Diastolic BP (`mmHg`).
 - **Built-in Validation:** Rejects non-positive ages, invalid gender codes, negative medical values, unrealistic blood sugar values (`< 40` or `> 600 mg/dL`), and `Systolic <= Diastolic`.
 - **Automatic Feature Computation:** Converts blood sugar units and computes `Pulse_pressure = Systolic - Diastolic` before running inference.
@@ -144,6 +148,8 @@ Heart-Attack-Prediction-App/
 │   └── Medical dataset Info.docx           # Feature reference notes
 ├── Presentation/
 │   └── Heart Attack Prediction.pptx        # Project presentation slides
+├── assets/
+│   └── app-screenshot.png                  # Desktop app preview screenshot
 ├── requirements.txt                        # Python dependencies
 ├── .gitignore
 └── README.md
